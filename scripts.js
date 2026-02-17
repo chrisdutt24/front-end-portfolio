@@ -24,7 +24,7 @@ const translations = {
     "stack.eyebrow": "Frontend Stack",
     "stack.heading": "Sauberer Code für langlebige Webseiten",
     "stack.copy":
-      "Mein Fokus liegt auf schlanken, wartbaren Lösungen: semantisches HTML, modulare CSS-Architektur, Tailwind Utility-Patterns sowie performantes JavaScript und TypeScript – ergänzt durch React-Komponenten, MongoDB-Anbindungen und CMS-Erfahrung aus Projekten mit WordPress&nbsp;/ Elementor, Weblication und TYPO3.",
+      "Mein Fokus liegt auf schlanken, wartbaren Lösungen: semantisches HTML, modulare CSS-Architektur, Tailwind Utility-Patterns sowie performantes JavaScript und TypeScript – ergänzt durch React-Komponenten und CMS-Erfahrung aus Projekten mit WordPress&nbsp;/ Elementor, Weblication und TYPO3.",
     "stack.html.title": "HTML",
     "stack.html.copy":
       "Strukturierte Inhalte, ARIA-Rollen und SEO-Basics für bestmögliche Auffindbarkeit.",
@@ -43,7 +43,6 @@ const translations = {
     "stack.tagCore": "Core",
     "stack.tagTyped": "Typed",
     "stack.tagFramework": "Framework",
-    "stack.tagData": "Daten",
     "stack.tagIntegrations": "Integrationen",
     "stack.copySecondary":
       "Jede Lösung wird mit leichter Wartbarkeit, messbarer Performance und klaren Übergaben geplant. So bleiben Design, CMS-Integration und Analytics jederzeit nachvollziehbar für dein Team.",
@@ -60,9 +59,6 @@ const translations = {
     "stack.react.title": "React",
     "stack.react.copy":
       "Komponentenbasierte Interfaces mit Hooks, State-Management und Wiederverwendbarkeit.",
-    "stack.mongo.title": "MongoDB",
-    "stack.mongo.copy":
-      "Dokumentenorientierte Datenbanken für flexible Inhalte und schnelle Prototypen.",
     "stack.cms.title": "CMS &amp; Integrationen",
     "stack.cms.copy":
       "Komponenten und Workflows in WordPress&nbsp;/ Elementor, Weblication und TYPO3.",
@@ -185,7 +181,7 @@ const translations = {
     "stack.eyebrow": "Frontend stack",
     "stack.heading": "Clean code for long-lasting websites",
     "stack.copy":
-      "I focus on lean, maintainable solutions: semantic HTML, modular CSS architectures, Tailwind utility patterns, and high-performing JavaScript and TypeScript—paired with React components, MongoDB integrations, and CMS experience from projects with WordPress / Elementor, Weblication, and TYPO3.",
+      "I focus on lean, maintainable solutions: semantic HTML, modular CSS architectures, Tailwind utility patterns, and high-performing JavaScript and TypeScript—paired with React components and CMS experience from projects with WordPress / Elementor, Weblication, and TYPO3.",
     "stack.html.title": "HTML",
     "stack.html.copy":
       "Structured content, ARIA roles, and SEO basics for the best possible visibility.",
@@ -204,7 +200,6 @@ const translations = {
     "stack.tagCore": "Core",
     "stack.tagTyped": "Typed",
     "stack.tagFramework": "Framework",
-    "stack.tagData": "Data",
     "stack.tagIntegrations": "Integrations",
     "stack.copySecondary":
       "Every build is planned for maintainability, measurable performance, and clean handovers so design, CMS integration, and analytics stay transparent for your team.",
@@ -221,9 +216,6 @@ const translations = {
     "stack.react.title": "React",
     "stack.react.copy":
       "Component-driven interfaces with hooks, state management, and reusability.",
-    "stack.mongo.title": "MongoDB",
-    "stack.mongo.copy":
-      "Document databases for flexible content and rapid prototyping.",
     "stack.cms.title": "CMS &amp; Integrations",
     "stack.cms.copy":
       "Components and workflows in WordPress / Elementor, Weblication, and TYPO3.",
