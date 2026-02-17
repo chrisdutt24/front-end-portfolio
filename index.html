@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Christian Duttlinger – Webdesigner &amp; Frontend-Entwickler für moderne
+      Websites
+    </title>
+    <meta
+      name="description"
+      content="Christian Duttlinger gestaltet individuelle Webdesigns, entwickelt performante Frontend-Lösungen und begleitet Unternehmen sowie Selbstständige von der Strategie bis zum Launch."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      src="https://cloud.ccm19.de/app.js?apiKey=891bb73e43c478657b044cb41f4356b7d288e1e1d9914585&amp;domain=6900c839e5682b94fe0a6252"
+      referrerpolicy="origin"
+    ></script>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-9GTQN2XN52"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-9GTQN2XN52");
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          data-i18n-aria-label="nav.toggle"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <button class="branding" type="button">
+          <img
+            class="logo"
+            src="images/Design ohne Titel (1).png"
+            alt="Portrait von Christian Duttlinger"
+            data-i18n-alt="branding.logoAlt"
+          />
+          <div>
+            <p class="name">Christian Duttlinger</p>
+            <p class="role" data-i18n="branding.role">
+              Webdesigner & Frontend-Entwickler
+            </p>
+          </div>
+        </button>
+        <div
+          class="lang-switch lang-switch--header"
+          role="group"
+          aria-label="Sprache auswählen"
+          data-i18n-aria-label="nav.toggleGroup"
+        >
+          <button
+            type="button"
+            class="lang-option is-active"
+            data-lang="de"
+            aria-pressed="true"
+            aria-label="Deutsch"
+            data-i18n-aria-label="nav.langDe"
+          >
+            <span aria-hidden="true">DE</span>
+          </button>
+          <button
+            type="button"
+            class="lang-option"
+            data-lang="en"
+            aria-pressed="false"
+            aria-label="Englisch"
+            data-i18n-aria-label="nav.langEn"
+          >
+            <span aria-hidden="true">EN</span>
+          </button>
+        </div>
+        <nav
+          class="main-nav"
+          aria-label="Hauptnavigation"
+          data-i18n-aria-label="nav.aria"
+          id="main-nav"
+        >
+          <a href="#anchor" data-i18n="nav.services">Leistungen</a>
+          <a href="#projekte" data-i18n="nav.projects">Projekte</a>
+          <a href="#prozess" data-i18n="nav.process">Arbeitsweise</a>
+          <div
+            class="lang-switch"
+            role="group"
+            aria-label="Sprache auswählen"
+            data-i18n-aria-label="nav.toggleGroup"
+          >
+            <button
+              type="button"
+              class="lang-option is-active"
+              data-lang="de"
+              aria-pressed="true"
+              aria-label="Deutsch"
+              data-i18n-aria-label="nav.langDe"
+            >
+              <span aria-hidden="true">DE</span>
+            </button>
+            <button
+              type="button"
+              class="lang-option"
+              data-lang="en"
+              aria-pressed="false"
+              aria-label="Englisch"
+              data-i18n-aria-label="nav.langEn"
+            >
+              <span aria-hidden="true">EN</span>
+            </button>
+          </div>
+          <a href="#kontakt" class="btn btn-primary" data-i18n="nav.cta"
+            >Projekt starten</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="start">
+        <div class="container">
+          <div class="hero-text">
+            <h1 data-i18n="hero.headline">
+              Webseiten, die Eindruck machen – und Ergebnisse liefern.
+            </h1>
+            <p data-i18n="hero.copy">
+              Ich konzipiere und entwickle maßgeschneiderte Webseiten für
+              Unternehmen und Selbstständige – vom sauberen HTML-Markup über
+              präzises CSS bis zu performanten JavaScript-Interfaces.
+            </p>
+            <div class="hero-actions">
+              <a
+                class="btn btn-primary"
+                href="#kontakt"
+                data-i18n="hero.ctaPrimary"
+                >Jetzt anfragen</a
+              >
+              <a
+                class="btn btn-ghost"
+                href="#projekte"
+                data-i18n="hero.ctaSecondary"
+                >Referenzen ansehen</a
+              >
+            </div>
+          </div>
+          <div class="hero-portrait">
+            <figure class="portrait-card">
+              <img
+                src="images/Design ohne Titel (1).png"
+                alt="Portrait von Christian Duttlinger, Webdesigner und Frontend-Entwickler"
+                data-i18n-alt="hero.portraitAlt"
+              />
+              <figcaption>
+                <p class="portrait-name">Christian Duttlinger</p>
+                <p class="portrait-role" data-i18n="branding.role">
+                  Webdesigner &amp; Frontend-Entwickler
+                </p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="stack"
+        aria-label="Tech Stack"
+        data-i18n-aria-label="stack.aria"
+      >
+        <div class="container">
+          <div class="stack-content">
+            <header class="stack-header">
+              <p class="eyebrow" data-i18n="stack.eyebrow">Frontend Stack</p>
+              <h2 data-i18n="stack.heading">
+                Sauberer Code für langlebige Webseiten
+              </h2>
+              <p class="stack-intro" data-i18n="stack.copy">
+                Mein Fokus liegt auf schlanken, wartbaren Lösungen: semantisches
+                HTML, modulare CSS-Architektur, Tailwind Utility-Patterns sowie
+                performantes JavaScript und TypeScript – ergänzt durch
+                React-Komponenten, MongoDB-Anbindungen und CMS-Erfahrung aus
+                Projekten mit WordPress&nbsp;/ Elementor, Weblication und TYPO3.
+              </p>
+              <p class="stack-intro" data-i18n="stack.copySecondary">
+                Jede Lösung wird mit leichter Wartbarkeit, messbarer Performance
+                und klaren Übergaben geplant. So bleiben Design, CMS-Integration
+                und Analytics jederzeit nachvollziehbar für dein Team.
+              </p>
+            </header>
+            <div class="stack-grid">
+              <article class="stack-card" data-stack="html">
+                <div class="stack-card-meta">
+                  <span class="stack-tag" data-i18n="stack.tagMarkup"
+                    >Markup</span
+                  >
+                </div>
+                <h3 data-i18n="stack.html.title">HTML</h3>
+                <p data-i18n="stack.html.copy">
+                  Strukturierte Inhalte, ARIA-Rollen und SEO-Basics für
+                  bestmögliche Auffindbarkeit.
+                </p>
+              </article>
+              <article class="stack-card" data-stack="css">
+                <div class="stack-card-meta">
+                  <span class="stack-tag" data-i18n="stack.tagStyling"
+                    >Styling</span
+                  >
+                </div>
+                <h3 data-i18n="stack.css.title">CSS</h3>
+                <p data-i18n="stack.css.copy">
+                  Systematische Styles mit Flexbox, Grid und skalierbaren
+                  Komponenten-Patterns.
+                </p>
+              </article>
+              <article class="stack-card" data-stack="typescript">
+                <div class="stack-card-meta">
+                  <span class="stack-tag" data-i18n="stack.tagTyped"
+                    >Typed</span
+                  >
+                </div>
+                <h3 data-i18n="stack.ts.title">TypeScript</h3>
+                <p data-i18n="stack.ts.copy">
+                  Typisiertes JavaScript für robuste Komponenten und klare APIs.
+                </p>
+              </article>
+              <article class="stack-card" data-stack="react">
+                <div class="stack-card-meta">
+                  <span class="stack-tag" data-i18n="stack.tagFramework"
+                    >Framework</span
+                  >
+                </div>
+                <h3 data-i18n="stack.react.title">React</h3>
+                <p data-i18n="stack.react.copy">
+                  Komponentenbasierte Interfaces mit Hooks, State-Management und
+                  Wiederverwendbarkeit.
+                </p>
+              </article>
+            </div>
+            <div class="stack-row">
+              <article class="stack-card" data-stack="tailwind">
+                <div class="stack-card-meta">
+                  <span class="stack-tag" data-i18n="stack.tagUtility"
+                    >Utility</span
+                  >
+                </div>
+                <h3 data-i18n="stack.tailwind.title">Tailwind CSS</h3>
+                <p data-i18n="stack.tailwind.copy">
+                  Utility-first Workflows für schnelle Prototypen und
+                  skalierbare Designsysteme ohne redundanten Code.
+                </p>
+              </article>
+              <article class="stack-card" data-stack="javascript">
+                <div class="stack-card-meta">
+                  <span class="stack-tag" data-i18n="stack.tagCore">Core</span>
+                </div>
+                <h3 data-i18n="stack.js.title">JavaScript</h3>
+                <p data-i18n="stack.js.copy">
+                  Vanilla JS für Interaktionen, Micro-Animationen und
+                  Integrationen ohne unnötigen Ballast.
+                </p>
+              </article>
+              <article class="stack-card" data-stack="mongodb">
+                <div class="stack-card-meta">
+                  <span class="stack-tag" data-i18n="stack.tagData">Daten</span>
+                </div>
+                <h3 data-i18n="stack.mongo.title">MongoDB</h3>
+                <p data-i18n="stack.mongo.copy">
+                  Dokumentenorientierte Datenbanken für flexible Inhalte und
+                  schnelle Prototypen.
+                </p>
+              </article>
+              <article class="stack-card" data-stack="cms">
+                <div class="stack-card-meta">
+                  <span class="stack-tag" data-i18n="stack.tagIntegrations"
+                    >Integrationen</span
+                  >
+                </div>
+                <h3 data-i18n="stack.cms.title">CMS &amp; Integrationen</h3>
+                <p data-i18n="stack.cms.copy">
+                  Komponenten und Workflows in WordPress&nbsp;/ Elementor,
+                  Weblication und TYPO3.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div id="anchor"></div>
+      <section
+        class="services"
+        id="leistungen"
+        aria-label="Leistungen"
+        data-i18n-aria-label="services.aria"
+      >
+        <div class="container">
+          <div class="services-layout">
+            <div class="services-intro">
+              <p class="eyebrow" data-i18n="services.eyebrow">Leistungen</p>
+              <h2
+                id="leistungen-heading"
+                data-i18n="services.heading"
+                data-anchor-offset="20"
+              >
+                Von der Idee zur performanten Webseite
+              </h2>
+              <p class="services-intro-copy" data-i18n="services.copy">
+                Ob Relaunch, Landingpage oder kompletter Markenauftritt – ich
+                begleite dich von der ersten Skizze bis zum Go-Live.
+              </p>
+              <p class="services-intro-copy" data-i18n="services.copySecondary">
+                Jede Phase erhält klare Dokumentation und ein sauber übergebenes
+                Setup, damit dein Team sofort weiterarbeiten kann.
+              </p>
+              <div class="services-meta">
+                <div class="services-meta-item">
+                  <span class="services-meta-label">Strategie</span>
+                  <p data-i18n="services.strategy.item1">
+                    Workshops &amp; Zielgruppen-Analyse
+                  </p>
+                </div>
+                <div class="services-meta-item">
+                  <span class="services-meta-label">Branding</span>
+                  <p data-i18n="services.design.item2">
+                    Illustrationen &amp; Icons
+                  </p>
+                </div>
+                <div class="services-meta-item">
+                  <span class="services-meta-label">Tech</span>
+                  <p data-i18n="services.dev.item2">
+                    Integration von CMS (z.B. Webflow, WordPress)
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="services-timeline">
+              <article class="service-step" data-service="strategy">
+                <div class="service-card-header">
+                  <span class="service-badge" aria-hidden="true">01</span>
+                  <h3 data-i18n="services.strategy.title">
+                    Strategie &amp; Beratung
+                  </h3>
+                </div>
+                <p data-i18n="services.strategy.copy">
+                  Gemeinsam analysieren wir Zielgruppe, Angebot und Ziele.
+                  Daraus entsteht eine klare Inhalts- und Navigationsstruktur.
+                </p>
+              </article>
+              <article class="service-step" data-service="design">
+                <div class="service-card-header">
+                  <span class="service-badge" aria-hidden="true">02</span>
+                  <h3 data-i18n="services.design.title">
+                    Design &amp; Branding
+                  </h3>
+                </div>
+                <p data-i18n="services.design.copy">
+                  Ein visuelles Konzept, das deine Marke stärkt. Modern,
+                  professionell und auf mobile Endgeräte abgestimmt.
+                </p>
+              </article>
+              <article class="service-step" data-service="development">
+                <div class="service-card-header">
+                  <span class="service-badge" aria-hidden="true">03</span>
+                  <h3 data-i18n="services.dev.title">
+                    Entwicklung &amp; Launch
+                  </h3>
+                </div>
+                <p data-i18n="services.dev.copy">
+                  Handgeschriebener HTML-, CSS- und JavaScript-Code sorgt für
+                  schnelle Ladezeiten und eine Pflege, die dein Team versteht.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="projects"
+        id="projekte"
+        aria-label="Referenzen"
+        data-i18n-aria-label="projects.aria"
+        data-anchor-offset="28"
+      >
+        <div class="container">
+          <header class="section-heading">
+            <p class="eyebrow" data-i18n="projects.eyebrow">Referenzen</p>
+            <h2 data-i18n="projects.heading">Ausgewählte Projekte</h2>
+            <p class="section-intro" data-i18n="projects.copy">
+              Ein Blick auf Webseiten, die ich für Kund:innen aus verschiedenen
+              Branchen umgesetzt habe.
+            </p>
+          </header>
+          <div class="project-grid">
+            <article class="project-card featured-project">
+              <img
+                src="images/follow-the-carrot-preview.png"
+                alt="Screenshot der Website follow-the-carrot.com mit Reiseangebot für Berlin"
+                data-i18n-alt="projects.follow.alt"
+              />
+              <div class="project-content">
+                <h3>Follow the Carrot</h3>
+                <p data-i18n="projects.follow.copy">
+                  Travel Package für Berlin-Besucher:innen: personalisierter
+                  Reiseplan, eSIM, ÖPNV-Pass, Reiseversicherung,
+                  Sprach-Cheat-Sheet und Packliste – alles auf einer Landingpage
+                  gebündelt.
+                </p>
+                <ul class="project-tags">
+                  <li data-i18n="projects.follow.tag1">Landingpage</li>
+                  <li data-i18n="projects.follow.tag2">UX Konzeption</li>
+                  <li data-i18n="projects.follow.tag3">HTML/CSS/JS</li>
+                </ul>
+                <a
+                  class="project-link"
+                  href="https://follow-the-carrot.com"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="projects.visit"
+                  >Website besuchen</a
+                >
+              </div>
+            </article>
+            <article class="project-card featured-project">
+              <img
+                src="images/helaba-preview.png"
+                alt="Screenshot der Website helaba.com mit der Startseite der Helaba Landesbank"
+                data-i18n-alt="projects.helaba.alt"
+              />
+              <div class="project-content">
+                <h3>Helaba.com Stories</h3>
+                <p data-i18n="projects.helaba.copy">
+                  Corporate Plattform der Landesbank Hessen-Thüringen mit
+                  modularen Landingpages für Geschäfts- und Privatkund:innen,
+                  klar strukturierte Startseite und integrierte Verlinkungen auf
+                  die jeweiligen Unterseiten – umgesetzt auf Basis des
+                  Weblication CMS.
+                </p>
+                <ul class="project-tags">
+                  <li data-i18n="projects.helaba.tag1">Corporate Website</li>
+                  <li data-i18n="projects.helaba.tag2">Design System</li>
+                  <li data-i18n="projects.helaba.tag3">Accessibility</li>
+                  <li data-i18n="projects.helaba.tag4">Weblication CMS</li>
+                </ul>
+                <a
+                  class="project-link"
+                  href="https://www.helaba.com"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="projects.visit"
+                  >Website besuchen</a
+                >
+              </div>
+            </article>
+            <article class="project-card">
+              <img
+                src="images/bundesbau-preview.png"
+                alt="Screenshot der Website bundesbau.de mit Projektübersicht des Bundesbau-Portals"
+                data-i18n-alt="projects.bundesbau.alt"
+              />
+              <div class="project-content">
+                <h3>Bundesbau.de Projekte</h3>
+                <p data-i18n="projects.bundesbau.copy">
+                  Informationsplattform des Bundesministeriums für Wohnen,
+                  Stadtentwicklung und Bauwesen mit gefilterten Projektlisten,
+                  regionaler Verantwortungszuordnung und Dokumenten-Downloads –
+                  gepflegt über ein erweitertes TYPO3-CMS.
+                </p>
+                <ul class="project-tags">
+                  <li data-i18n="projects.bundesbau.tag1">Government Portal</li>
+                  <li data-i18n="projects.bundesbau.tag2">UX Optimierung</li>
+                  <li data-i18n="projects.bundesbau.tag3">TYPO3 CMS</li>
+                </ul>
+                <a
+                  class="project-link"
+                  href="https://www.bundesbau.de"
+                  target="_blank"
+                  rel="noopener"
+                  data-i18n="projects.visit"
+                  >Website besuchen</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="testimonial"
+        aria-label="Kundenstimmen"
+        data-i18n-aria-label="testimonial.aria"
+      >
+        <div class="container">
+          <div class="testimonial-card">
+            <p class="quote" data-i18n="testimonial.quote">
+              „Christian hat unsere Marke online zum Leben erweckt. Der Launch
+              verlief reibungslos und die Conversionrate verdoppelte sich nach
+              wenigen Wochen.“
+            </p>
+            <div class="person">
+              <img
+                src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80"
+                alt="Portrait eines zufriedenen Kunden"
+                data-i18n-alt="testimonial.portraitAlt"
+              />
+              <div>
+                <p class="person-name">Julia Kopp</p>
+                <p class="person-role" data-i18n="testimonial.role">
+                  Marketing Lead, Consulting Collective
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="process"
+        id="prozess"
+        aria-label="Ablauf"
+        data-i18n-aria-label="process.aria"
+        data-anchor-offset="0"
+      >
+        <div class="container">
+          <header class="section-heading">
+            <p class="eyebrow" data-i18n="process.eyebrow">Ablauf</p>
+            <h2 data-i18n="process.heading">So entstehen Projekte mit mir</h2>
+          </header>
+          <ol class="process-steps">
+            <li>
+              <h3 data-i18n="process.step1.title">Kickoff &amp; Analyse</h3>
+              <p data-i18n="process.step1.copy">
+                Wir klären Ziele, Zielgruppen und Inhalte. Daraus entsteht ein
+                belastbarer Projektplan.
+              </p>
+            </li>
+            <li>
+              <h3 data-i18n="process.step2.title">Design Sprints</h3>
+              <p data-i18n="process.step2.copy">
+                In iterativen Schleifen entstehen klickbare Prototypen, die
+                frühe Tests mit Stakeholdern ermöglichen.
+              </p>
+            </li>
+            <li>
+              <h3 data-i18n="process.step3.title">Entwicklung &amp; Launch</h3>
+              <p data-i18n="process.step3.copy">
+                Sauberer Code, messbare KPIs und eine strukturierte Übergabe,
+                damit dein Team weiterarbeiten kann.
+              </p>
+            </li>
+            <li>
+              <h3 data-i18n="process.step4.title">Optimierung</h3>
+              <p data-i18n="process.step4.copy">
+                Nach dem Go-Live begleite ich gerne weiter bei Verbesserungen,
+                A/B-Tests und Feature-Rollouts.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section
+        class="cta"
+        id="kontakt"
+        aria-label="Kontakt"
+        data-i18n-aria-label="cta.aria"
+      >
+        <div class="container">
+          <div class="cta-content">
+            <h2 data-i18n="cta.heading">Bereit für den nächsten Auftritt?</h2>
+            <p data-i18n="cta.copy">
+              Erzähl mir in wenigen Zeilen dein Projekt, und ich melde mich mit
+              einer Einschätzung sowie einem Vorschlag für den nächsten Schritt.
+            </p>
+
+            <!-- Formular mit Netlify-Integration -->
+            <form
+              class="contact-form"
+              name="contact"
+              method="POST"
+              data-netlify="true"
+              netlify-honeypot="bot-field"
+              action="/danke"
+            >
+              <!-- Versteckte Felder für Netlify -->
+              <input type="hidden" name="form-name" value="contact" />
+              <p
+                class="hidden"
+                aria-hidden="true"
+                style="position: absolute; left: -9999px"
+              >
+                <label
+                  >Nicht ausfüllen:
+                  <input name="bot-field" />
+                </label>
+              </p>
+
+              <div class="form-grid">
+                <label>
+                  <span data-i18n="cta.form.nameLabel">Name</span>
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Max Mustermann"
+                    data-i18n-placeholder="cta.form.namePlaceholder"
+                    required
+                  />
+                </label>
+
+                <label>
+                  <span data-i18n="cta.form.companyLabel">Unternehmen</span>
+                  <input
+                    type="text"
+                    name="company"
+                    placeholder="Mustermann GmbH"
+                    data-i18n-placeholder="cta.form.companyPlaceholder"
+                  />
+                </label>
+
+                <label>
+                  <span data-i18n="cta.form.emailLabel">E-Mail</span>
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="name@unternehmen.de"
+                    data-i18n-placeholder="cta.form.emailPlaceholder"
+                    required
+                  />
+                </label>
+
+                <label class="full">
+                  <span data-i18n="cta.form.projectLabel"
+                    >Projektbeschreibung</span
+                  >
+                  <textarea
+                    name="message"
+                    rows="4"
+                    placeholder="Was soll die Webseite leisten?"
+                    data-i18n-placeholder="cta.form.projectPlaceholder"
+                  ></textarea>
+                </label>
+              </div>
+
+              <button
+                class="btn btn-primary"
+                type="submit"
+                data-i18n="cta.form.submit"
+              >
+                Projektanfrage senden
+              </button>
+
+              <p class="privacy" data-i18n="cta.form.privacy">
+                Mit dem Absenden bestätigst du, dass ich deine Angaben zur
+                Beantwortung deiner Anfrage verarbeiten darf.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <p class="footer-name">Christian Duttlinger</p>
+          <p data-i18n="footer.role">Webdesign &amp; Frontend-Entwicklung</p>
+        </div>
+        <div class="footer-links">
+          <a href="mailto:hello@christianduttlinger.de"
+            >anfrage-website@gmx.de</a
+          >
+          <a href="datenschutz.html">Datenschutzerklärung</a>
+          <a
+            href="#"
+            class="js-cookie-settings"
+            data-i18n="footer.cookieSettings"
+            >Cookie-Einstellungen</a
+          >
+        </div>
+        <p class="footer-meta" data-i18n="footer.meta">
+          © <span id="year"></span> Christian Duttlinger. Alle Rechte
+          vorbehalten.
+        </p>
+      </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
